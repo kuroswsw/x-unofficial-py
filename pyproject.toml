@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x-unofficial"
+version = "0.1.0"
+description = "Unofficial Python client for X's private web API (stdlib only), with a continuous event Listener"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "x-unofficial contributors" }]
+keywords = ["x", "twitter", "api", "unofficial", "client", "web"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/kuroswsw/x-unofficial-py"
+Issues = "https://github.com/kuroswsw/x-unofficial-py/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

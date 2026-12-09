@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Secrets — never commit session files
+web-session*.json
+sessions.json
+*.har
+
+# Login browser profile (playwright-core / Edge user-data)
+login-profile/
+.playwright/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
